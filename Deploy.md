@@ -5,7 +5,7 @@ web-push generate-vapid-keys <br/>
 php artisan passport:install <br/>
 php artisan websockets:serve <br/>
 
-##Search
+## Search
 
 в .env добавить SCOUT_DRIVER=tntsearch <br/>
 после установки модулей, сборки и засеивания необходимо выполнить <br/>
