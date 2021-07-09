@@ -1,5 +1,5 @@
-yarn global add web-push 
-web-push generate-vapid-keys 
-Полученные ключи добавляем в .env 
-php artisan passport:install 
-php artisan websockets:serve 
+yarn global add web-push <br/>
+web-push generate-vapid-keys <br/>
+Полученные ключи добавляем в .env <br/>
+php artisan passport:install <br/>
+php artisan websockets:serve <br/>
